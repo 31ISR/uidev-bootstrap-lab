@@ -1,0 +1,44 @@
+/* Переопределение основных цветов Bootstrap */
+:root {
+    --bs-primary: #4a90e2;      /* Основной голубой цвет для кнопок и акцентов */
+    --bs-success: #2ecc71;      /* Зеленый для бейджей "Хит" */
+    --bs-warning: #ffc107;      /* Желтый для бейджей "Новинка" */
+    --bs-info: #17a2b8;         /* Бирюзовый для коммерческого блока */
+}
+
+/* Красивые тени, скругления и анимация при наведении на карточки услуг */
+.card {
+    border: none !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Курсор-рука для кликабельных картинок в галерее */
+.cursor-pointer {
+    cursor: pointer;
+}
+
+/* Стилизация полей ввода формы при фокусе */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--bs-primary);
+    box-shadow: 0 0 0 0.2rem rgba(74, 144, 226, 0.25);
+}
+
+/* Эффект увеличения кнопки отправки заявки */
+.btn-primary {
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.btn-primary:hover {
+    transform: scale(1.02);
+}
+
+/* Скругление углов у изображений внутри карточек услуг */
+.card img {
+    object-fit: cover;
+    height: 250px;
+}
