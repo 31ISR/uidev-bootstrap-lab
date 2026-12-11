@@ -1,0 +1,25 @@
+{
+  "name": "uidev-bootstrap-lab-grachev",
+  "version": "1.0.0",
+  "description": "Последний коммит и пул реквест должен быть оформлен до ???",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/31ISR/uidev-bootstrap-lab-Grachev.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/31ISR/uidev-bootstrap-lab-Grachev/issues"
+  },
+  "homepage": "https://github.com/31ISR/uidev-bootstrap-lab-Grachev#readme",
+  "dependencies": {
+    "bootstrap": "^5.3.2",
+    "live-server": "^1.2.2"
+  }
+}
